@@ -77,7 +77,7 @@ I’m sorry, but I can only help with questions related to student performance a
 |---|---|---|
 | 1 | Called only `calculate_mean`. | None needed. |
 | 2 | Called `calculate_mean`, then `identify_weak_subject`; values matched (80, Statistics, 65). | The interpretation was brief. |
-| 3 | The invalid marks were rejected, but only the first (120) was reported; -5 was not mentioned. | Validate all marks and return every error together. |
+| 3 | The function rejected the input but its error named only the first invalid mark (120). In this run the reply did not mention -5; in the Colab run (see screenshots) the model added it itself. | Validate all marks and return every error together. |
 | 4 | Asked for the marks without calling a function. | Remember the question so the next message can supply the marks. |
 | 5 | Declined the train booking. | None needed. |
 

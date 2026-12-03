@@ -19,7 +19,7 @@ I register the three functions once as a plugin and then call them by name with 
 A native function is normal Python code. It gives the same output for the same input and works without an API key. A semantic function is a prompt that a language model completes. It is good for explaining results, but the wording can change each time and it needs an AI service.
 
 ## 7. How can your agent be made more reliable?
-- Report all invalid marks together. In my test with 120 and -5, only 120 was reported.
+- Report all invalid marks together. With 120 and -5, the function returned an error for 120 only. In one run the reply missed -5, and in my Colab run the model noticed it by itself.
 - Tell the interpretation prompt not to assume topics. It suggested hypothesis testing and regression although I gave no topic details.
 - Remember earlier messages, so the user can send missing marks as a follow-up.
 - Check that the numbers in the final answer match the function results.
